@@ -7,7 +7,7 @@
 | Rio | [Сайт](https://raphamorim.io/rio/) · [GitHub](https://github.com/raphamorim/rio) | MIT | Терминал с GPU-ускорением и современной отрисовкой. |
 | Tabby | [Сайт](https://tabby.sh/) · [GitHub](https://github.com/Eugeny/tabby) | MIT | Вкладки, SSH и последовательные подключения, поддержка плагинов. |
 | Windows Terminal | [Сайт](https://aka.ms/terminal) · [GitHub](https://github.com/microsoft/terminal) | MIT | Терминал Microsoft с профилями, вкладками и разделением панелей. |
-| ConEmu | [Сайт](https://conemu.github.io/) · [GitHub](https://github.com/ConEmu/ConEmu) | BSD-3-Clause | Зрелая оболочка консоли Windows; проверьте актуальный статус поддержки. |
+| ConEmu | [Сайт](https://conemu.github.io/) · [GitHub](https://github.com/ConEmu/ConEmu) | BSD-3-Clause | Зрелая оболочка консоли Windows; проверьте актуальный статус поддержки. |\n| PowerShell 7 | [Сайт](https://learn.microsoft.com/powershell/) · [GitHub](https://github.com/PowerShell/PowerShell) | MIT | Современная кроссплатформенная оболочка и среда сценариев; отличается от встроенного в Windows Windows PowerShell 5.1.
 
 ## Критерии сравнения
 
