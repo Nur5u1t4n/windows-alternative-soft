@@ -21,7 +21,7 @@
 | GitHub CLI | [Website](https://cli.github.com/) · [GitHub](https://github.com/cli/cli) | MIT | Official command-line interface for GitHub: repositories, issues, pull requests, releases and Actions. |
 | bat | [GitHub](https://github.com/sharkdp/bat) | MIT or Apache-2.0 | `cat` alternative with syntax highlighting, line numbers and Git-aware output. |
 | delta | [GitHub](https://github.com/dandavison/delta) | MIT | Syntax-highlighting pager for Git diffs. |
-| eza | [GitHub](https://github.com/eza-community/eza) | MIT | Modern `ls` replacement with icons, metadata and tree views. |
+| eza | [GitHub](https://github.com/eza-community/eza) | EUPL-1.2 | Modern `ls` replacement with icons, metadata and tree views. |
 | fd | [GitHub](https://github.com/sharkdp/fd) | Apache-2.0 or MIT | Fast, user-friendly alternative to `find`. |
 | fzf | [GitHub](https://github.com/junegunn/fzf) | MIT | General-purpose fuzzy finder for files, command history and command output. |
 | jq | [Website](https://jqlang.org/) · [GitHub](https://github.com/jqlang/jq) | MIT | Command-line JSON processor and query tool. |
