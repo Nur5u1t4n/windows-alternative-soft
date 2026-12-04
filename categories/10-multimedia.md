@@ -13,4 +13,5 @@
 | SumatraPDF | [Website](https://www.sumatrapdfreader.org/) · [GitHub](https://github.com/sumatrapdfreader/sumatrapdf) | GPL-3.0 | Lightweight document reader. |
 | Greenshot | [Website](https://getgreenshot.org/) · [GitHub](https://github.com/greenshot/greenshot) | GPL-3.0 | Screenshot capture and annotation. |
 | Flameshot | [Website](https://flameshot.org/) · [GitHub](https://github.com/flameshot-org/flameshot) | GPL-3.0 | Screenshot and annotation utility; verify Windows feature parity. |
-| ShareX | [Website](https://getsharex.com/) · [GitHub](https://github.com/ShareX/ShareX) | GPL-3.0 | Capture, recording, OCR and workflow automation. |\n| AIMP | [Website](https://aimp.ru/) | Freeware; proprietary application with separately licensed third-party components | Audio player and music library manager; Windows builds include x86/x64 and ARM64 variants.
+| ShareX | [Website](https://getsharex.com/) · [GitHub](https://github.com/ShareX/ShareX) | GPL-3.0 | Capture, recording, OCR and workflow automation. |
+| AIMP | [Website](https://aimp.ru/) | Freeware; proprietary application with separately licensed third-party components | Audio player and music library manager; Windows builds include x86/x64 and ARM64 variants.
