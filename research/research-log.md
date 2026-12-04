@@ -29,7 +29,7 @@ For licenses, prioritize the repository's LICENSE/COPYING file and official lice
 
 ## 2026-12-05 — Installed-software inventory review
 
-- Compared the user's Windows installed-app inventory with the existing catalog and added missing relevant applications: AIMP, Brave, Oracle VirtualBox, PowerShell 7, Telegram Desktop, GitHub CLI, GitHub Copilot CLI, bat, delta, eza, fd, fzf, jq, ripgrep, zoxide, Claude Desktop, LM Studio, Ollama, Kiro CLI, T3 Code and TRAE.
+- Compared the user's Windows installed-app inventory with the existing catalog and added missing relevant applications: AIMP, Brave, Oracle VirtualBox, PowerShell 7, Telegram Desktop, GitHub CLI, GitHub Copilot CLI, bat, delta, eza, fd, fzf, jq, ripgrep, zoxide, Visual Studio Code, Visual Studio Community, Claude Desktop, LM Studio, Ollama, Kiro CLI, T3 Code and TRAE.
 - Added dedicated browser and AI/local-model categories and mirrored the entries in Russian.
 - Checked upstream sources for project purpose, supported Windows versions where stated, and license model. T3 Code's current application licensing remains marked for verification.
 - Did not add system runtimes, language toolchains, fonts, drivers, bundled Windows components, games or unclear internal dependencies as standalone catalog applications (for example Node.js, Python, Rustup, JetBrainsMono Nerd Font, DeepSeek Harness and Steam games).
