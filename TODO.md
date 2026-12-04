@@ -19,7 +19,7 @@
 - [ ] Expand each category with detailed pros, cons, alternatives and use cases.
 - [ ] Add missing categories only when there are enough credible candidates.
 - [ ] Verify QuireTWM's canonical repository, license and maintenance status.
-- [ ] Verify Vealo – Clean Desktop's current editions, pricing and source availability.
+- [ ] Verify Vealo's detailed license terms and privacy policy; Steam confirms a free base app and a separate paid Pro DLC.
 - [ ] Review licensing nuances for projects with bundled third-party components.
 
 ## Comparisons and testing
