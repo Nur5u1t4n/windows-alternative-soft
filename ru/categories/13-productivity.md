@@ -21,7 +21,7 @@
 | GitHub CLI | [Сайт](https://cli.github.com/) · [GitHub](https://github.com/cli/cli) | MIT | Официальный интерфейс командной строки для GitHub: репозитории, issues, pull requests, релизы и Actions. |
 | bat | [GitHub](https://github.com/sharkdp/bat) | MIT или Apache-2.0 | Альтернатива `cat` с подсветкой синтаксиса, нумерацией строк и интеграцией с Git. |
 | delta | [GitHub](https://github.com/dandavison/delta) | MIT | Пейджер с подсветкой синтаксиса для Git diff. |
-| eza | [GitHub](https://github.com/eza-community/eza) | MIT | Современная альтернатива `ls` с иконками, метаданными и древовидным выводом. |
+| eza | [GitHub](https://github.com/eza-community/eza) | EUPL-1.2 | Современная альтернатива `ls` с иконками, метаданными и древовидным выводом. |
 | fd | [GitHub](https://github.com/sharkdp/fd) | Apache-2.0 или MIT | Быстрая и удобная альтернатива `find`. |
 | fzf | [GitHub](https://github.com/junegunn/fzf) | MIT | Универсальный нечёткий поиск по файлам, истории команд и выводу других программ. |
 | jq | [Сайт](https://jqlang.org/) · [GitHub](https://github.com/jqlang/jq) | MIT | Обработка и выборка данных JSON из командной строки. |
