@@ -29,7 +29,7 @@
 
 ## 2026-12-05 — Сверка со списком установленного ПО
 
-- Сопоставил список установленных программ Windows с текущим каталогом и добавил отсутствующие подходящие приложения: AIMP, Brave, Oracle VirtualBox, PowerShell 7, Telegram Desktop, GitHub CLI, bat, delta, eza, fd, fzf, jq, ripgrep, zoxide, Claude Desktop, LM Studio, Ollama, Kiro CLI, T3 Code и TRAE.
+- Сопоставил список установленных программ Windows с текущим каталогом и добавил отсутствующие подходящие приложения: AIMP, Brave, Oracle VirtualBox, PowerShell 7, Telegram Desktop, GitHub CLI, GitHub Copilot CLI, bat, delta, eza, fd, fzf, jq, ripgrep, zoxide, Claude Desktop, LM Studio, Ollama, Kiro CLI, T3 Code и TRAE.
 - Созданы отдельные категории браузеров и ИИ/локальных моделей; записи продублированы в русской версии.
 - По upstream-источникам проверены назначение проектов, заявленная поддержка Windows и модели лицензирования. Для T3 Code условия лицензирования самого приложения оставлены на дополнительную проверку.
 - Не добавлял как самостоятельные приложения системные runtime-компоненты, языковые toolchain, шрифты, драйверы, встроенные компоненты Windows, игры и неясные внутренние зависимости (например, Node.js, Python, Rustup, JetBrainsMono Nerd Font, DeepSeek Harness и игры из Steam).
