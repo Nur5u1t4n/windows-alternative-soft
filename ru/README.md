@@ -30,7 +30,9 @@
 11. [Сети и удалённый доступ](categories/11-networking.md)
 12. [Архиваторы и пакетные менеджеры](categories/12-package-managers.md)
 13. [Продуктивность и разработка](categories/13-productivity.md)
-14. [Безопасность и резервное копирование](categories/14-security-backup.md)\n15. [Веб-браузеры](categories/15-web-browsers.md)\n16. [ИИ-ассистенты и инструменты для локальных моделей](categories/16-ai-tools.md)
+14. [Безопасность и резервное копирование](categories/14-security-backup.md)
+15. [Веб-браузеры](categories/15-web-browsers.md)
+16. [ИИ-ассистенты и инструменты для локальных моделей](categories/16-ai-tools.md)
 
 ## Сравнения
 
