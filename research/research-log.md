@@ -8,6 +8,14 @@
 - License and pricing claims marked "Needs verification" must be checked against current upstream sources before being treated as definitive.
 - Dynamic facts (latest release, recent commits, Windows 11 support) should be checked again at the time of publication.
 
+## 2026-12-05 — Vealo – Clean Desktop
+
+- Identified the project from its [Steam store page](https://store.steampowered.com/app/4940750/Vealo_Clean_Desktop/) and [official help center](https://vealo.app/help/).
+- Confirmed it is a Windows 10/11 desktop customization app with an icon panel/search, themes, wallpapers (including video), widgets, visual effects, cursors, profiles, multi-monitor support and RGB integrations.
+- Steam lists the base app as free and Vealo Pro as a separate one-time DLC purchase ($2.99 USD at the time checked). Price and regional availability may change.
+- No public source repository or open-source license is listed on the Steam page; catalog it as proprietary unless the developer publishes contrary licensing information.
+- Developer help describes startup settings and log locations. Privacy claims should be checked against the linked privacy policy before making stronger statements.
+
 ## Research policy
 
 For licenses, prioritize the repository's LICENSE/COPYING file and official licensing documentation. For pricing, use the vendor's current pricing page. For maintenance, inspect releases and meaningful commits rather than relying only on stars or issue counts.
