@@ -13,4 +13,5 @@
 | SumatraPDF | [Сайт](https://www.sumatrapdfreader.org/) · [GitHub](https://github.com/sumatrapdfreader/sumatrapdf) | GPL-3.0 | Лёгкая программа для чтения документов. |
 | Greenshot | [Сайт](https://getgreenshot.org/) · [GitHub](https://github.com/greenshot/greenshot) | GPL-3.0 | Создание и аннотирование скриншотов. |
 | Flameshot | [Сайт](https://flameshot.org/) · [GitHub](https://github.com/flameshot-org/flameshot) | GPL-3.0 | Создание и аннотирование скриншотов; проверьте полноту реализации функций в Windows. |
-| ShareX | [Сайт](https://getsharex.com/) · [GitHub](https://github.com/ShareX/ShareX) | GPL-3.0 | Захват экрана, запись, OCR и автоматизация рабочих сценариев. |\n| AIMP | [Сайт](https://aimp.ru/) | Бесплатное ПО (freeware); проприетарное приложение с отдельно лицензируемыми сторонними компонентами | Аудиоплеер и менеджер музыкальной библиотеки; доступны сборки для Windows x86/x64 и ARM64.
+| ShareX | [Сайт](https://getsharex.com/) · [GitHub](https://github.com/ShareX/ShareX) | GPL-3.0 | Захват экрана, запись, OCR и автоматизация рабочих сценариев. |
+| AIMP | [Сайт](https://aimp.ru/) | Бесплатное ПО (freeware); проприетарное приложение с отдельно лицензируемыми сторонними компонентами | Аудиоплеер и менеджер музыкальной библиотеки; доступны сборки для Windows x86/x64 и ARM64.
