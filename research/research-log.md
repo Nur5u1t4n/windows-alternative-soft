@@ -16,6 +16,13 @@
 - No public source repository or open-source license is listed on the Steam page; catalog it as proprietary unless the developer publishes contrary licensing information.
 - Developer help describes startup settings and log locations. Privacy claims should be checked against the linked privacy policy before making stronger statements.
 
+## 2026-12-05 — Handy
+
+- Verified the project through its [official GitHub repository](https://github.com/cjpais/Handy) and [project website](https://handy.computer/).
+- Confirmed it is free, MIT-licensed, cross-platform (Windows, macOS and Linux), and designed for fully offline speech-to-text.
+- The app uses a configurable keyboard shortcut and inserts the transcription into the active text field. Recognition supports Whisper models and Parakeet V3; model availability and hardware acceleration depend on the selected model and system.
+- Note: the Handy name, logo and brand assets are not covered by the software's open-source license.
+
 ## Research policy
 
 For licenses, prioritize the repository's LICENSE/COPYING file and official licensing documentation. For pricing, use the vendor's current pricing page. For maintenance, inspect releases and meaningful commits rather than relying only on stars or issue counts.
