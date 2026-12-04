@@ -1,5 +1,7 @@
 # Windows Alternative Software
 
+[English version](README.md) · [Русская версия](ru/README.md)
+
 Curated collection of alternatives for Windows 10/11: open-source projects, freeware, freemium tools and commercial software worth knowing about.
 
 The catalog is **not an endorsement list**. It records what each tool does, its license and pricing model, Windows support, maintenance signals, trade-offs and practical fit.
