@@ -2,7 +2,7 @@
 
 ## 2026-12-05 — Initial catalog structure
 
-- Created the repository structure and 14 category files.
+- Created the repository structure and 16 category files.
 - Added an initial candidate list based on the research conversation.
 - This first pass is a **curation draft**, not a complete legal, security or compatibility audit.
 - License and pricing claims marked "Needs verification" must be checked against current upstream sources before being treated as definitive.
@@ -26,3 +26,11 @@
 ## Research policy
 
 For licenses, prioritize the repository's LICENSE/COPYING file and official licensing documentation. For pricing, use the vendor's current pricing page. For maintenance, inspect releases and meaningful commits rather than relying only on stars or issue counts.
+
+## 2026-12-05 — Installed-software inventory review
+
+- Compared the user's Windows installed-app inventory with the existing catalog and added missing relevant applications: AIMP, Brave, Oracle VirtualBox, PowerShell 7, Telegram Desktop, GitHub CLI, bat, delta, eza, fd, fzf, jq, ripgrep, zoxide, Claude Desktop, LM Studio, Ollama, Kiro CLI, T3 Code and TRAE.
+- Added dedicated browser and AI/local-model categories and mirrored the entries in Russian.
+- Checked upstream sources for project purpose, supported Windows versions where stated, and license model. T3 Code's current application licensing remains marked for verification.
+- Did not add system runtimes, language toolchains, fonts, drivers, bundled Windows components, games or unclear internal dependencies as standalone catalog applications (for example Node.js, Python, Rustup, JetBrainsMono Nerd Font, DeepSeek Harness and Steam games).
+- Some CLI utilities are developer-oriented rather than general desktop apps; they are included because they are useful standalone Windows tools and are present in the inventory.
