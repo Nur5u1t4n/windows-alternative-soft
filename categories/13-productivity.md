@@ -15,6 +15,7 @@
 | WinMerge | [Website](https://winmerge.org/) · [GitHub](https://github.com/WinMerge/winmerge) | GPL-2.0+ | File and folder comparison/merge. |
 | Meld | [Website](https://meldmerge.org/) · [GitHub](https://github.com/GNOME/meld) | GPL-2.0+ | Visual diff and merge tool; check Windows packaging. |
 | Git Extensions | [Website](https://gitextensions.github.io/) · [GitHub](https://github.com/gitextensions/gitextensions) | GPL-3.0 | GUI for Git workflows. |
+| Handy | [Website](https://handy.computer/) · [GitHub](https://github.com/cjpais/Handy) | MIT | Offline, cross-platform speech-to-text. Uses a configurable shortcut to transcribe speech into the active text field; supports Windows, macOS and Linux. |
 
 ## Comparison criteria
 
