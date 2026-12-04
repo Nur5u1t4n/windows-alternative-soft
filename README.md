@@ -30,7 +30,7 @@ The catalog is **not an endorsement list**. It records what each tool does, its 
 11. [Networking and remote access](categories/11-networking.md)
 12. [Archive and package managers](categories/12-package-managers.md)
 13. [Productivity and development](categories/13-productivity.md)
-14. [Security and backup](categories/14-security-backup.md)
+14. [Security and backup](categories/14-security-backup.md)\n15. [Web browsers](categories/15-web-browsers.md)\n16. [AI assistants and local model tools](categories/16-ai-tools.md)
 
 ## Comparisons
 
