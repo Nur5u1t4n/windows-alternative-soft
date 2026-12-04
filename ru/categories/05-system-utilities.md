@@ -9,7 +9,7 @@
 | Nilesoft Shell | [Сайт](https://nilesoft.org/) · [GitHub](https://github.com/moudey/Shell) | Требует проверки | Настройка контекстного меню; проверьте лицензию и текущую совместимость. |
 | SoundSwitch | [Сайт](https://soundswitch.aaflalo.me/) · [GitHub](https://github.com/Belphemur/SoundSwitch) | GPL-2.0 (проверить актуальный репозиторий) | Переключение аудиоустройств с помощью горячих клавиш. |
 | ExplorerPatcher | [GitHub](https://github.com/valinet/ExplorerPatcher) | GPL-2.0 | Настройка оболочки; возможна чувствительность к обновлениям Windows. |
-| Windhawk | [Сайт](https://windhawk.net/) · [GitHub](https://github.com/ramensoftware/windhawk) | GPL-3.0 | Платформа модификаций; каждый мод следует оценивать отдельно. |
+| Windhawk | [Сайт](https://windhawk.net/) · [GitHub](https://github.com/ramensoftware/windhawk) | GPL-3.0 | Платформа модификаций; каждый мод следует оценивать отдельно. |\n| Oracle VirtualBox | [Сайт](https://www.virtualbox.org/) · [Загрузки и лицензирование](https://www.oracle.com/virtualization/technologies/vm/downloads/virtualbox-downloads.html) | Базовый пакет — GPL-3.0; Extension Pack распространяется на отдельных условиях PUEL | Виртуализация для запуска гостевых операционных систем. Условия Extension Pack нужно проверять отдельно, особенно при коммерческом использовании.
 
 ## Предостережение
 
