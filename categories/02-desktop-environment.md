@@ -12,7 +12,7 @@
 | Open-Shell | [GitHub](https://github.com/Open-Shell/Open-Shell-Menu) | MIT | Classic Start menu and Explorer enhancements. |
 | ExplorerPatcher | [GitHub](https://github.com/valinet/ExplorerPatcher) | GPL-2.0 | Windows shell/taskbar customization; OS updates can affect stability. |
 | TrafficMonitor | [GitHub](https://github.com/zhongyang219/TrafficMonitor) | GPL-3.0 | Network speed and system monitoring in a compact panel. |
-| Vealo – Clean Desktop | Official page and current editions need verification | Proprietary / pricing needs verification | Candidate for desktop decluttering; confirm current product identity, pricing and Windows support before recommending. |
+| [Vealo – Clean Desktop](https://store.steampowered.com/app/4940750/Vealo_Clean_Desktop/) | [Steam page](https://store.steampowered.com/app/4940750/Vealo_Clean_Desktop/) · [Help](https://vealo.app/help/) | Proprietary; free base app + paid Pro DLC | Windows 10/11 desktop customization suite: gathers desktop icons into a searchable panel, supports themes, wallpapers/video wallpapers, widgets, effects, cursors, profiles, multi-monitor layouts and RGB lighting integrations. Vealo Pro is a one-time purchase (Steam listed $2.99 at review time); no subscription. No public source repository or open-source license is listed on the Steam page. |
 
 ## Panel architecture: YASB vs Zebar
 
