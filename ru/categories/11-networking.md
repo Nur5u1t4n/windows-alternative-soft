@@ -11,7 +11,7 @@
 | FileZilla | [Сайт](https://filezilla-project.org/) · [GitHub](https://github.com/GNOME/filezilla) | GPL-2.0+ | FTP/SFTP-клиент; проверьте редакцию и встроенные компоненты. |
 | qBittorrent | [Сайт](https://www.qbittorrent.org/) · [GitHub](https://github.com/qbittorrent/qBittorrent) | GPL-2.0+ | BitTorrent-клиент. |
 | AB Download Manager | [GitHub](https://github.com/amir1376/ab-download-manager) | MIT | Менеджер загрузок; проверьте актуальный релиз и интеграцию с браузерами. |
-| rclone | [Сайт](https://rclone.org/) · [GitHub](https://github.com/rclone/rclone) | MIT | Синхронизация из командной строки и управление облачными хранилищами. |
+| rclone | [Сайт](https://rclone.org/) · [GitHub](https://github.com/rclone/rclone) | MIT | Синхронизация из командной строки и управление облачными хранилищами. |\n| Telegram Desktop | [Сайт](https://desktop.telegram.org/) · [GitHub](https://github.com/TelegramOrg/Telegram-desktop) | GPL-3.0 с исключением для OpenSSL | Официальный кроссплатформенный настольный клиент Telegram: сообщения, звонки и обмен файлами.
 
 ## Примечания по безопасности
 
