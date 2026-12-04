@@ -11,7 +11,7 @@
 | FileZilla | [Website](https://filezilla-project.org/) · [GitHub](https://github.com/GNOME/filezilla) | GPL-2.0+ | FTP/SFTP client; verify edition and bundled components. |
 | qBittorrent | [Website](https://www.qbittorrent.org/) · [GitHub](https://github.com/qbittorrent/qBittorrent) | GPL-2.0+ | BitTorrent client. |
 | AB Download Manager | [GitHub](https://github.com/amir1376/ab-download-manager) | MIT | Download manager; check current release and browser integration. |
-| rclone | [Website](https://rclone.org/) · [GitHub](https://github.com/rclone/rclone) | MIT | Command-line synchronization and cloud storage management. |
+| rclone | [Website](https://rclone.org/) · [GitHub](https://github.com/rclone/rclone) | MIT | Command-line synchronization and cloud storage management. |\n| Telegram Desktop | [Website](https://desktop.telegram.org/) · [GitHub](https://github.com/TelegramOrg/Telegram-desktop) | GPL-3.0 with OpenSSL exception | Official cross-platform desktop client for Telegram; messaging, calls and file sharing.
 
 ## Security notes
 
